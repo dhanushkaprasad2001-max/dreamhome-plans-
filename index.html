@@ -53,6 +53,27 @@
       line-height: 1.65;
     }
     a { color: inherit; }
+    .skip-link {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 100;
+      padding: 10px 14px;
+      transform: translateY(-150%);
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      transform: translateY(0);
+      outline: 3px solid var(--navy);
+      outline-offset: 3px;
+    }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
     .container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
     .topline {
       background: var(--navy);
@@ -339,6 +360,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="topline">
     <div class="container">
       <span>House plans · Modern homes · Interior inspiration</span>
@@ -364,7 +386,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container hero-grid">
         <div>

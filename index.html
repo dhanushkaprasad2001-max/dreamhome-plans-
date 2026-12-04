@@ -371,8 +371,8 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="index.html">DreamHome<span> Plans</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav class="nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">☰</button>
+      <nav class="nav" id="main-navigation" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="house-plans.html">House Plans</a>
         <a href="modern-homes.html">Modern Homes</a>
@@ -568,6 +568,15 @@
         menuButton.setAttribute('aria-label', 'Open navigation');
         menuButton.textContent = '☰';
       });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navigation.classList.contains('open')) {
+        navigation.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open navigation');
+        menuButton.textContent = '☰';
+        menuButton.focus();
+      }
     });
   </script>
 </body>

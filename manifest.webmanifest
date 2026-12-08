@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "DreamHome Plans",
+  "short_name": "DreamHome",
+  "description": "House plans, modern home inspiration and interior design ideas.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14243a"
+}
